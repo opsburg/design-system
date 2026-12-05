@@ -83,7 +83,7 @@
         "@storybook/addon-a11y": "10.6.5",
         "@storybook/addon-docs": "10.6.5",
         "@storybook/react-vite": "10.6.5",
-        "@tailwindcss/vite": "4.1.11",
+        "@tailwindcss/vite": "4.3.5",
         "@types/node": "^26.1.2",
         "@types/react": "^19.2.18",
         "@types/react-dom": "^19.2.4",
@@ -94,7 +94,7 @@
         "react-dom": "^19.2.8",
         "react-hook-form": "^7.84.0",
         "storybook": "10.6.5",
-        "tailwindcss": "4.1.11",
+        "tailwindcss": "4.3.5",
         "typescript": "^7.0.2",
         "vite": "^8.2.1",
         "vite-plugin-dts": "^5.0.3"
